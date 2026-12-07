@@ -28,6 +28,15 @@ AI Agent, 시뮬레이션, 인터랙티브 콘텐츠에도 관심이 많고, 떠
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://fabflow-yoon.vercel.app/">
+        <img src="./assets/fabflow-live-dark.webp" width="100%" alt="FAB FLOW 실제 LIVE FAB 다크 모드 화면" />
+      </a>
+      <h3><a href="https://fabflow-yoon.vercel.app/">FAB FLOW</a></h3>
+      <p>OHT와 FOUP의 물류 흐름을 관찰하고 직접 운영하는 반도체 FAB 시뮬레이터. 다양한 조건을 바꾸며 물류 시스템을 실험합니다.</p>
+      <p><sub>Next.js · TypeScript · Three.js · Simulation</sub></p>
+      <p><a href="https://fabflow-yoon.vercel.app/"><b>Launch Simulation</b></a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://kotomachi-yoon.vercel.app/">
         <img src="./assets/kotomachi.webp?v=20261101-title" width="100%" alt="KotoMachi 실제 배포 게임 화면" />
       </a>
@@ -35,15 +44,6 @@ AI Agent, 시뮬레이션, 인터랙티브 콘텐츠에도 관심이 많고, 떠
       <p>삿포로의 일상을 여행하며 일본어를 배우는 스토리형 2D RPG. 대화, 탐색, 학습을 하나의 작은 세계에 담았습니다.</p>
       <p><sub>React · TypeScript · Canvas · PWA</sub></p>
       <p><a href="https://kotomachi-yoon.vercel.app/"><b>Play Game</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://fabflow-yoon.vercel.app/">
-        <img src="./assets/fabflow.webp" width="100%" alt="FAB FLOW 실제 배포 시뮬레이션 화면" />
-      </a>
-      <h3><a href="https://fabflow-yoon.vercel.app/">FAB FLOW</a></h3>
-      <p>OHT와 FOUP의 물류 흐름을 관찰하고 직접 운영하는 반도체 FAB 시뮬레이터. 다양한 조건을 바꾸며 물류 시스템을 실험합니다.</p>
-      <p><sub>Next.js · TypeScript · Three.js · Simulation</sub></p>
-      <p><a href="https://fabflow-yoon.vercel.app/"><b>Launch Simulation</b></a></p>
     </td>
   </tr>
 </table>
