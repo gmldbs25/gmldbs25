@@ -29,7 +29,7 @@ AI Agent, 시뮬레이션, 인터랙티브 콘텐츠에도 관심이 많고, 떠
   <tr>
     <td width="50%" valign="top">
       <a href="https://fabflow-yoon.vercel.app/">
-        <img src="./assets/fabflow-live-dark.webp" width="100%" alt="FAB FLOW 실제 LIVE FAB 다크 모드 화면" />
+        <img src="./assets/fabflow-live-dark-closeup.webp" width="100%" alt="LIVE FAB 다크 모드의 장비와 OHT 운반 차량 근접 화면" />
       </a>
       <h3><a href="https://fabflow-yoon.vercel.app/">FAB FLOW</a></h3>
       <p>OHT와 FOUP의 물류 흐름을 관찰하고 직접 운영하는 반도체 FAB 시뮬레이터. 다양한 조건을 바꾸며 물류 시스템을 실험합니다.</p>
