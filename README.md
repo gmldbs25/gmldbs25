@@ -4,8 +4,8 @@
 
 **Backend Engineer · AI Agents · Creative Development**
 
-Java/Spring 기반 백엔드 개발을 중심으로 일하고 있습니다.  
-AI Agent, 시뮬레이션, 인터랙티브 콘텐츠에도 관심이 많고, 떠오른 아이디어를 실제로 동작하는 소프트웨어로 만드는 것을 즐깁니다.
+Java/Spring 기반 백엔드 개발을 중심으로 일하고 있습니다.
+AI Agent, 시뮬레이션, 인터랙티브 콘텐츠에도 관심이 많고, 떠오른 아이디어를 실제로 동작하는 소프트웨어로 만드는 것을 좋아합니다.
 
 ---
 
@@ -19,7 +19,7 @@ AI Agent, 시뮬레이션, 인터랙티브 콘텐츠에도 관심이 많고, 떠
 
 **Interactive Portfolio · Development Stories**
 
-개인 프로젝트의 결과물과 제작 과정을 모아둔 포트폴리오입니다. AI, 게임, 시뮬레이션을 비롯한 작업들을 인터랙티브 콘텐츠와 개발 기록으로 소개합니다.
+개인 프로젝트의 결과물과 제작 과정을 모아둔 공간입니다. AI, 게임, 시뮬레이션을 비롯한 작업들을 인터랙티브 콘텐츠와 개발 기록으로 소개합니다.
 
 [**Explore Build Canvas**](https://gmldbs25.github.io/build-canvas/) · [**Source Code**](https://github.com/gmldbs25/build-canvas)
 
@@ -32,7 +32,7 @@ AI Agent, 시뮬레이션, 인터랙티브 콘텐츠에도 관심이 많고, 떠
         <img src="./assets/fabflow-live-dark-closeup.webp" width="100%" alt="LIVE FAB 다크 모드의 장비와 OHT 운반 차량 근접 화면" />
       </a>
       <h3><a href="https://fabflow-yoon.vercel.app/">FAB FLOW</a></h3>
-      <p>OHT와 FOUP의 물류 흐름을 관찰하고 직접 운영하는 반도체 FAB 시뮬레이터. 다양한 조건을 바꾸며 물류 시스템을 실험합니다.</p>
+      <p>OHT와 FOUP의 물류 흐름을 관찰하고 직접 운영하는 반도체 FAB 시뮬레이터. 실제로 동작하는 가상 FAB 공간을 탐험합니다.</p>
       <p><sub>Next.js · TypeScript · Three.js · Simulation</sub></p>
       <p><a href="https://fabflow-yoon.vercel.app/"><b>Launch Simulation</b></a></p>
     </td>
